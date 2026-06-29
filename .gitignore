@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# uploads locales del modo desarrollo
+/public/uploads/
+
 # production
 /build
 
